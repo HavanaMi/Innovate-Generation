@@ -817,3 +817,21 @@ header > img[src*="Banner index_1.jpg"] {
   margin: 0 auto 18px !important;
   object-fit: contain !important;
 }
+
+
+/* === HOME IMAGE: FULL WIDTH UNDER TOP NAV === */
+header > .home-header-image {
+  display: block !important;
+  width: calc(100% + 40px) !important;
+  max-width: none !important;
+  height: auto !important;
+  max-height: none !important;
+  margin: -24px -20px 18px !important;
+  object-fit: cover !important;
+}
+@media (max-width:700px) {
+  header > .home-header-image {
+    width: calc(100% + 28px) !important;
+    margin: -18px -14px 16px !important;
+  }
+}
