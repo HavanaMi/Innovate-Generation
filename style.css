@@ -584,3 +584,28 @@ section .talent-card .half-image img{
 }
 
 
+
+
+/* === FINAL NAV FIX: consistent, stable menu on every page === */
+nav {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  min-height: 62px;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  padding: 10px 14px !important;
+}
+nav a {
+  display: inline-block;
+  margin: 0 8px !important;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  nav { gap: 6px 8px; padding: 10px 8px !important; }
+  nav a { margin: 0 4px !important; font-size: .95rem; }
+}
