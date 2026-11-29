@@ -609,3 +609,39 @@ nav a {
   nav { gap: 6px 8px; padding: 10px 8px !important; }
   nav a { margin: 0 4px !important; font-size: .95rem; }
 }
+
+
+/* === FINAL STABILITY FIX: same header and nav geometry on every page === */
+header {
+  height: 220px !important;
+  min-height: 220px !important;
+  box-sizing: border-box !important;
+  padding: 20px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+}
+header > img {
+  max-height: 120px !important;
+  width: auto !important;
+  object-fit: contain !important;
+}
+nav {
+  height: 62px !important;
+  min-height: 62px !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+}
+@media (max-width: 700px) {
+  header {
+    height: auto !important;
+    min-height: 150px !important;
+    max-height: none !important;
+  }
+  nav {
+    height: auto !important;
+    min-height: 62px !important;
+  }
+}
