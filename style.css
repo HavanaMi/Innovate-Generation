@@ -802,3 +802,18 @@ nav.filters {
   body > nav:not(.filters) { gap:6px 8px !important; padding:10px 8px !important; }
   body > nav:not(.filters) a { margin:0 4px !important; font-size:.95rem !important; }
 }
+
+
+/* === HOME HEADER IMAGE SIZE FIX ===
+   Keep the homepage image large and proportional.
+   The previous global 140px cap made it look like a small photo. */
+header > img[src*="Banner%20index_1.jpg"],
+header > img[src*="Banner index_1.jpg"] {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  margin: 0 auto 18px !important;
+  object-fit: contain !important;
+}
