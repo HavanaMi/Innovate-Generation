@@ -645,3 +645,104 @@ nav {
     min-height: 62px !important;
   }
 }
+
+
+/* === SITE-WIDE HEADER / NAV / FOOTER CLEANUP — 2026-11-29 === */
+
+/* Do not crop page headings or the home tagline. */
+header {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  box-sizing: border-box !important;
+  padding: 20px 15px !important;
+}
+header > img {
+  max-height: none !important;
+  width: auto;
+  max-width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+/* Main site navigation: same appearance on every page. */
+nav:not(.filters) {
+  background: #303030 !important;
+  color: #fff !important;
+  min-height: 62px;
+  height: auto !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  padding: 10px 14px !important;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+nav:not(.filters) a {
+  color: #fff !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+  margin: 0 8px !important;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+nav:not(.filters) a:hover,
+nav:not(.filters) a:focus {
+  color: #ffcc00 !important;
+}
+
+/* Creative Futures filter controls are not the site navigation. */
+nav.filters {
+  position: static !important;
+  min-height: 0 !important;
+  height: auto !important;
+  background: transparent !important;
+  color: #222 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+/* Shared footer */
+.site-footer {
+  margin-top: 40px;
+  padding: 24px 16px !important;
+  background: #303030 !important;
+  color: #fff !important;
+  text-align: center;
+  border: 0 !important;
+}
+.site-footer p {
+  margin: 5px 0;
+  color: #fff !important;
+}
+.site-footer .footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.site-footer a {
+  color: #fff !important;
+  text-decoration: none;
+  font-weight: 600;
+}
+.site-footer a:hover,
+.site-footer a:focus {
+  color: #ffcc00 !important;
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  nav:not(.filters) {
+    padding: 10px 8px !important;
+    gap: 6px 8px;
+  }
+  nav:not(.filters) a {
+    margin: 0 4px !important;
+    font-size: .95rem;
+  }
+}
