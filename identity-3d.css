@@ -9,7 +9,7 @@
   text-align: left;
 }
 .ig-identity-heading {
-  transform: translateX(32px);
+  transform: translateX(90px);
 }
 .ig-identity-heading h1 {
   font-size: clamp(2.4rem, 5.4vw, 4.5rem);
