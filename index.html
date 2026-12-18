@@ -25,6 +25,7 @@
 
   <link rel="icon" type="image/png" href="/images/favicon.png">
   <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="identity-3d.css?v=1">
 
   <!-- Minimalne style (naprawy wyglądu + funkcje) -->
   <style>
@@ -176,8 +177,33 @@
 
 <header>
   <img class="home-header-image" src="images/Banner%20index_1.jpg" alt="Innovate Generation banner" style="max-width:100%; height:auto; margin-bottom:10px;" />
-  <h1 style="font-size:3em; margin:10px 0 5px;">Innovate Generation</h1>
-  <p style="font-size:1.4em; margin:0;">Social Innovation. Real Impact.</p>
+  <div class="ig-identity-layout">
+    <div class="ig-identity-heading">
+      <h1>Innovate Generation</h1>
+      <p>Social Innovation. Real Impact.</p>
+    </div>
+    <div class="ig-identity-stage" data-ig-identity>
+      <canvas class="ig-identity-cord" aria-hidden="true"></canvas>
+      <span class="ig-identity-fallback-cord" aria-hidden="true"></span>
+      <button type="button" class="ig-identity-pass" aria-label="Turn over the Innovate Generation creative pass" aria-pressed="false" disabled>
+        <span class="ig-identity-clip" aria-hidden="true"></span>
+        <span class="ig-identity-card" aria-hidden="true">
+          <span class="ig-identity-face ig-identity-front">
+            <span class="ig-identity-logo"><img src="images/Logo.png" alt="" draggable="false"></span>
+            <span class="ig-identity-creative">Creative<br>Futures</span>
+            <span class="ig-identity-tag">Art · Fashion · Photography</span>
+            <span class="ig-identity-bottom">Innovate Generation CIC</span>
+          </span>
+          <span class="ig-identity-face ig-identity-back">
+            <span class="ig-identity-logo"><img src="images/Logo.png" alt="" draggable="false"></span>
+            <span class="ig-identity-back-text">Social Innovation.<br>Real Impact.</span>
+            <span class="ig-identity-bottom">innovategeneration.com</span>
+          </span>
+        </span>
+      </button>
+      <p class="ig-identity-instructions">Drag the pass or tap to turn it over.</p>
+    </div>
+  </div>
 </header>
 
 
@@ -393,6 +419,7 @@ document.addEventListener('click',e=>{const img=e.target.closest('img[data-zoom]
 </script>
 
 <script src="contact-form.js" defer></script>
+<script src="identity-3d.js?v=1" defer></script>
 </body>
 </html>
 
