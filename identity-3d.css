@@ -6,10 +6,12 @@
   gap: 24px;
   width: min(1094px, calc(100% - 40px));
   margin: 4px auto 0;
+  padding-left: 90px;
+  box-sizing: border-box;
   text-align: left;
 }
 .ig-identity-heading {
-  transform: translateX(90px);
+  transform: none;
 }
 .ig-identity-heading h1 {
   font-size: clamp(2.4rem, 5.4vw, 4.5rem);
@@ -187,7 +189,7 @@
 }
 .ig-identity-stage.is-enhanced .ig-identity-instructions { visibility: visible; }
 @media (max-width: 900px) {
-  .ig-identity-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .ig-identity-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-left: 0; }
   .ig-identity-heading { transform: none; text-align: center; }
   .ig-identity-heading h1 { text-align: center; }
   .ig-identity-stage { width: min(100%, 440px); margin: 0 auto; transform: none; }
