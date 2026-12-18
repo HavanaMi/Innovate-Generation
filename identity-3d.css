@@ -27,7 +27,7 @@
   color: #55504f;
 }
 .ig-identity-stage {
-  transform: translateX(-75px);
+  transform: translateX(-180px);
   --pass-width: 178px;
   --pass-height: 242px;
   --pass-top: 118px;
