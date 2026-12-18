@@ -1,15 +1,15 @@
 /* Innovate Generation interactive identity — homepage only. */
 .ig-identity-layout {
   display: grid;
-  grid-template-columns: 560px 570px;
+  grid-template-columns: 520px 570px;
   align-items: center;
   gap: 0;
-  width: min(1130px, 100%);
+  width: min(1090px, 100%);
   margin: 4px auto 0;
   text-align: left;
 }
 .ig-identity-heading {
-  transform: translateX(115px);
+  transform: translateX(35px);
 }
 .ig-identity-heading h1 {
   font-size: clamp(2.4rem, 5.4vw, 4.5rem);
@@ -27,7 +27,7 @@
   color: #55504f;
 }
 .ig-identity-stage {
-  transform: translateX(-180px);
+  transform: none;
   --pass-width: 178px;
   --pass-height: 242px;
   --pass-top: 118px;
